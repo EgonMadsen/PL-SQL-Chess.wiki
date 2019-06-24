@@ -31,7 +31,7 @@ Knowledge about Oracle databases
     
 ### HISTORY
  Migrated from the Engine of PIGbase4 v2.8, I coded with M2Amiga Modula-2 v4.2 (in the mid 90ties).
-![Screendump of Pigbase4](https://ibb.co/mtWktT4)
+[https://ibb.co/mtWktT4](Screendump)
 ### FUTURE
  I'm working on a new version with some more stuff:
  - support of polyglot format (opening books)
