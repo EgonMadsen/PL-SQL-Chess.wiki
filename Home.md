@@ -2,7 +2,7 @@
 
 Here You can read about and download the (to my knowledge) first and only Chess Engine coded in Oracle pl/sql language.
 
-TECHNICAL (Oracle PL/SQL)
+### TECHNICAL (Oracle PL/SQL)
  PL/SQL is a quite restricted and slow language, not the perfect choice for a Chess Engine.
  If You want top strength, don't use PL-PIG-Chess, but go for Stockfish, one of the strongest Chess Engines.
 
@@ -23,9 +23,16 @@ TECHNICAL (Oracle PL/SQL)
  - primitive text-based interface included for playing and executing different test-suites, like:
     bkTest, ColditzTest, ReinfeldTest and many other test-suites.
     
-HISTORY
+### HISTORY
  Migrated from the Engine of PIGbase4 v2.8, I coded with M2Amiga Modula-2 v4.2 (in the mid 90ties).
 
+### FUTURE
+ I'm working on a new version with some more stuff:
+ - support of polyglot format (opening books)
+ - support of pgn format
+ - enhanced (automated) self-test framework
+ - a bit stronger
 
+And maybe one day I'll make a Oracle APEX based graphical interface.
 
 
