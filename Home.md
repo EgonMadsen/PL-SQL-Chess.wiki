@@ -22,6 +22,12 @@ Here You can read about and download the (to my knowledge) first and only Chess 
  - FEN and EPD is supported.  
  - primitive text-based interface included for playing and executing different test-suites, like:
     bkTest, ColditzTest, ReinfeldTest and many other test-suites.
+
+### Required:
+Access to a Oracle database (did You know, you can get one for free!)
+Access to create pls/sql packages on the database
+Access to execute pls/sql packages on the database
+Knowledge about Oracle databases
     
 ### HISTORY
  Migrated from the Engine of PIGbase4 v2.8, I coded with M2Amiga Modula-2 v4.2 (in the mid 90ties).
@@ -30,7 +36,7 @@ Here You can read about and download the (to my knowledge) first and only Chess 
  I'm working on a new version with some more stuff:
  - support of polyglot format (opening books)
  - support of pgn format
- - enhanced (automated) self-test framework
+ - enhanced (automated) self-test and debugging framework
  - a bit stronger
 
 And maybe one day I'll make a Oracle APEX based graphical interface.
