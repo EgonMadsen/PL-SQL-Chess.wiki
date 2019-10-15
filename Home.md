@@ -1,14 +1,19 @@
-#  Welcome to the PL-SQL-Chess wiki!
+#  Welcome to the PL-SQL-Chess wiki.
+***
 
-Here You can read about and download the (to my knowledge) first and only Chess Engine coded in <color #E62E19> ORACLE </color> pl/sql language.
+
+Here You can read about and download the (to my knowledge) first and only Chess Engine coded in the ORACLE pl/sql language.
 
 ### TECHNICAL (Oracle PL/SQL)
- PL/SQL is a quite restricted and slow language, not the perfect choice for a Chess Engine.
+ PL/SQL is a really good and fast language when used with ORACLE SQL as it is made for.
+ For a Chess Engine, PL/SQL is a quite restricted and slow language though, not the perfect choice.
  If You want top strength, don't use PL-PIG-Chess, but go for Stockfish, one of the strongest Chess Engines.
 
  Fair Performance is reached by intensive use of VARRAYS, SIMPLE_INTEGER and INLINE'able SET operators. 
  And by NOT using SQL features. By using Compile Native and Optimizer level even more speed is reachable.
- But still more than 200 times slower than more traditional languages like Modula2 or C.
+ But still more than 100 times slower than more traditional languages like Modula2 or C.
+
+ My wishes to PL/SQL would be more datatypes: 1 bit integer (SIMPLE_BOOLEAN), 8 bit integer (SIMPLE_BYTE) , 64 bit integer datatype (SIMPLE_LONGINT) and static arrays of SIMPLE datatypes (including RAW). A real CAST.  
 
 ### TECHNICAL (Chess)
  - Opening books
@@ -31,6 +36,7 @@ Here You can read about and download the (to my knowledge) first and only Chess 
     
 ### HISTORY
  Migrated from the Engine of PIGbase4 v2.8, I coded with M2Amiga Modula-2 v4.2 (in the mid 90ties).
+ 
 
 ### NEAR FUTURE
  A new version with some more stuff will come soon (hopefully before end 2019):
@@ -44,3 +50,5 @@ Here You can read about and download the (to my knowledge) first and only Chess 
  - Two different sets of graphics (including piecesets). 
 
 And maybe one day I'll make an Oracle APEX based graphical interface.
+> 
+***
