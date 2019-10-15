@@ -1,6 +1,6 @@
 #  Welcome to the PL-SQL-Chess wiki!
 
-Here You can read about and download the (to my knowledge) first and only Chess Engine coded in Oracle pl/sql language.
+Here You can read about and download the (to my knowledge) first and only Chess Engine coded in <color #E62E19> ORACLE </color> pl/sql language.
 
 ### TECHNICAL (Oracle PL/SQL)
  PL/SQL is a quite restricted and slow language, not the perfect choice for a Chess Engine.
@@ -24,21 +24,23 @@ Here You can read about and download the (to my knowledge) first and only Chess 
     bkTest, ColditzTest, ReinfeldTest and many other test-suites.
 
 ### Required:
-Access to a Oracle database (did You know, you can get one for free!)
-Access to create pls/sql packages on the database
-Access to execute pls/sql packages on the database
-Knowledge about Oracle databases
+ - Access to a Oracle database (did You know, you can get one for free!)
+ - Access to create pls/sql packages on the database
+ - Access to execute pls/sql packages on the database
+ - Knowledge about Oracle databases
     
 ### HISTORY
  Migrated from the Engine of PIGbase4 v2.8, I coded with M2Amiga Modula-2 v4.2 (in the mid 90ties).
 
-### FUTURE
- I'm working on a new version with some more stuff:
- - support of polyglot format (opening books)
- - support of pgn format
- - enhanced (automated) self-test and debugging framework
+### NEAR FUTURE
+ A new version with some more stuff will come soon (hopefully before end 2019):
  - a bit stronger
+ - speed is doubled
+ - support of pgn format.
+ - tree-time repetition detect.
+ - example code to the polyglot format (opening books)
+ - enhanced (automated) self-test and debugging framework
+ - simple html-based interface written in PL/SQL.
+ - Two different sets of graphics (including piecesets). 
 
-And maybe one day I'll make a Oracle APEX based graphical interface.
-
-
+And maybe one day I'll make an Oracle APEX based graphical interface.
