@@ -48,6 +48,7 @@ Here You can read about and download the (to my knowledge) first and only Chess 
  - enhanced (automated) self-test and debugging framework
  - Two different sets of graphics (including piecesets), released for free use in any way. 
  - New web GUI based on PL/SQL using HTML, JAVASCRIPT and CANVAS. 
+ You find this new version under 'Releases' in GitHub.
 
 ### References
 [DEMO (if you are lucky, its online)](https://u-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess)
