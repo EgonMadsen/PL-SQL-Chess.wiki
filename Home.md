@@ -53,3 +53,7 @@ Here You can read about and download the (to my knowledge) first and only Chess 
 ### References
 [DEMO (if you are lucky, its online)](https://u-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess)
 ***
+
+### Future
+I now have made a working PL/SQL Chess Engine and a PL/SQL based web-GUI. That was my ambition, so
+for now, v0.95 is expected to be the final version from me.   
