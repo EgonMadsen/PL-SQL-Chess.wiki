@@ -51,9 +51,9 @@ Here You can read about and download the (to my knowledge) first and only Chess 
  You find this new version under 'Releases' in GitHub.
 
 ### References
-[DEMO (if you are lucky, its online)](https://u-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess)
-![Screendump, graphics set Orange style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump1.png)
-[Screendump, graphics set Gray style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump2.png)
+ - [DEMO (if you are lucky, its online)](https://u-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess)
+ - [Screendump, graphics set Orange style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump1.png)
+ - [Screendump, graphics set Gray style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump2.png)
 ***
 
 ### Future
