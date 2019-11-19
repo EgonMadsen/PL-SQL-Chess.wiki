@@ -30,11 +30,11 @@ Here You can read about and download the (to my knowledge) first and only Chess 
  - Full working web GUI included. including two piecesets.
 
 ### Required:
+ - Knowledge about Oracle databases (would be nice if you are Oracle DBA og developer) 
  - Access to a Oracle database (did You know, you can get one for free!)
- - Access to create pls/sql packages on the database
- - Access to execute pls/sql packages on the database
+ - Access to create pls/sql packages and tables on the database
  - The GUI needs a web-server using mod_plsql.
- - Knowledge about Oracle databases (would be nice if you are Oracle DBA og developer)
+
     
 ### HISTORY
  Migrated from the Engine of PIGbase4 v2.8, I coded with M2Amiga Modula-2 v4.2 (in the mid 90ties).
@@ -45,13 +45,13 @@ Here You can read about and download the (to my knowledge) first and only Chess 
  - support of pgn format.
  - tree-time repetition detect.
  - transposition table
- - support of polyglot format (opening books)
- - enhanced (automated) self-test and debugging framework
+ - support of polyglot format (opening books).
+ - enhanced (automated) self-test and debugging framework.
  - Two different sets of graphics (including piecesets), released for free use in any way. 
  - New web GUI based on PL/SQL using HTML, JAVASCRIPT and CANVAS. 
- You find this new version under 'Releases' in GitHub.
+ You find this new version 0.95 under 'Releases' in GitHub.
 
-### References
+### References (new version 0.95)
  - [DEMO (if you are lucky, its online)](https://u-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess)
  - [Screendump, graphics set Orange style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump1.png) ([All gfx in .png format](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/img/png6464-Std))
  - [Screendump, graphics set Gray style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump2.png) ([All gfx in .png format](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/img/png9696-Skak))
