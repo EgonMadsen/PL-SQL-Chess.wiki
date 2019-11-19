@@ -16,24 +16,25 @@ Here You can read about and download the (to my knowledge) first and only Chess 
  My wishes to PL/SQL would be more datatypes: 1 bit integer (SIMPLE_BOOLEAN), 8 bit integer (SIMPLE_BYTE) , 64 bit integer datatype (SIMPLE_LONGINT) and static arrays of SIMPLE datatypes (including RAW). A real CAST.  
 
 ### TECHNICAL (Chess)
- - Opening books
- - Static evaluation
+ - Opening books (Polyglot supported)
+ - Static evaluation (inaccurate, but fast method)
  - quiescence deepening minimax algorithm with alpha/beta cut-off and sort for better pruning
  - Q-search (deeper selective search on killer-moves like check)
- - Leaf evaluation
+ - Leaf evaluation (with static deepening, inaccurate, but fast method)
  - Single CPU only
  - Supports 5 levels (from few seconds to several minutes pr move).
  - Rating: up to 1600
- - FEN and EPD is supported.  
+ - FEN and EPD is supported (standard formats for positions).   
  - primitive text-based interface included for playing and executing different test-suites, like:
     bkTest, ColditzTest, ReinfeldTest and many other test-suites.
+ - Full working web GUI included. including two piecesets.
 
 ### Required:
  - Access to a Oracle database (did You know, you can get one for free!)
  - Access to create pls/sql packages on the database
  - Access to execute pls/sql packages on the database
  - The GUI needs a web-server using mod_plsql.
- - Knowledge about Oracle databases
+ - Knowledge about Oracle databases (would be nice if you are Oracle DBA og developer)
     
 ### HISTORY
  Migrated from the Engine of PIGbase4 v2.8, I coded with M2Amiga Modula-2 v4.2 (in the mid 90ties).
