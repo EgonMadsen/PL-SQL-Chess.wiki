@@ -2,7 +2,7 @@
 ***
 
 
-Here You can read about and download the (to my knowledge) first and only Chess Engine coded in the ORACLE pl/sql language.
+Here You can read about and download the (to my knowledge) first and only Chess Engine coded in the ORACLE pl/sql language. It's a full-blown Chess Engine, playing real chess with support of the major chess data formats.
 
 ### TECHNICAL (Oracle PL/SQL)
  PL/SQL is a really good and fast language when used with ORACLE SQL as it is made for.
@@ -16,18 +16,19 @@ Here You can read about and download the (to my knowledge) first and only Chess 
  My wishes to PL/SQL would be more datatypes: 1 bit integer (SIMPLE_BOOLEAN), 8 bit integer (SIMPLE_BYTE) , 64 bit integer datatype (SIMPLE_LONGINT) and static arrays of SIMPLE datatypes (including RAW). A real CAST.  
 
 ### TECHNICAL (Chess)
- - Opening books (Polyglot supported)
- - Static evaluation (inaccurate, but fast method)
+ - Opening books (Polyglot format supported)
+ - Static evaluation (inaccurate, but fast method, using diverse nudging techniques)
  - quiescence deepening minimax algorithm with alpha/beta cut-off and sort for better pruning
- - Q-search (deeper selective search on killer-moves like check)
+ - Q-search (deeper selective search on killer-moves like check, null-moves, hash-tables)
  - Leaf evaluation (with static deepening, inaccurate, but fast method)
  - Single CPU only
- - Supports 5 levels (from few seconds to several minutes pr move).
- - Rating: up to 1600
- - FEN and EPD is supported (standard formats for positions).   
+ - Supports 5 levels (from less than a second to several minutes pr move).
+ - Rating: up to 1600 (on a good day...)
+ - PGN, FEN and EPD is supported (standard formats for positions).   
  - primitive text-based interface included for playing and executing different test-suites, like:
     bkTest, ColditzTest, ReinfeldTest and many other test-suites.
  - Full working web GUI included. including two piecesets.
+ - Fisherandom (from v0.97).
 
 ### Required:
  - Knowledge about Oracle databases (would be nice if you are Oracle DBA og developer) 
@@ -35,11 +36,21 @@ Here You can read about and download the (to my knowledge) first and only Chess 
  - Access to create pls/sql packages and tables on the database
  - The GUI needs a web-server using mod_plsql.
 
-    
+### Recommended:
+ - Packages ENGINE + ENGINE_EVAL should be compiled native as the code is optimized for that.
+  
 ### HISTORY
  Migrated from the Engine of PIGbase4 v2.8, I coded with M2Amiga Modula-2 v4.2 (in the mid 90ties).
-  
- November 2019: A new improved version 0.95, now with a GUI:
+   November 2019/ April 2020: improved versions 0.95/0.97, now with a GUI:
+
+ April 2020: improved versions 0.97:
+  - 30% faster than v0.95
+  - stronger (+70 ELO)
+  - Fisherandom
+  - Rare unstability is fixed
+  - Improvements to the support of PGN, FEN and EPD formats.
+
+ November 2019: improved versions 0.95, now with a GUI:
  - a bit stronger
  - speed is doubled
  - support of pgn format.
@@ -51,8 +62,9 @@ Here You can read about and download the (to my knowledge) first and only Chess 
  - New web GUI based on PL/SQL using HTML, JAVASCRIPT and CANVAS. 
  You find this new version 0.95 under 'Releases' in GitHub.
 
-### References (new version 0.95)
- - [DEMO (if you are lucky, its online)](https://u-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess)
+### References (new versions)
+ - [DEMO NEW GUI (if you are lucky, its online)](https://u-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI5.pl_chess)
+ - [DEMO OLD (if you are lucky, its online)](https://u-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess)
  - [Screendump, graphics set Orange style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump1.png) ([All gfx in .png format](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/img/png6464-Std))
  - [Screendump, graphics set Gray style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump2.png) ([All gfx in .png format](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/img/png9696-Skak))
  - [The original postscript type 1 font SKAK](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/FontSKAK)
@@ -60,5 +72,4 @@ Here You can read about and download the (to my knowledge) first and only Chess 
 ***
 
 ### Future
-I now have made a working PL/SQL Chess Engine and a PL/SQL based web-GUI. That was my ambition, so
-for now, v0.95 is expected to be the final version from me.   
+I now have made a working PL/SQL Chess Engine and a PL/SQL based web-GUI. That was my ambition, so v0.95 was expected to be the final version. The Corona disaster gave some spare time though, so v0.97 is here.
