@@ -71,12 +71,17 @@ July 2021: improved versions 1.0:
  - New web GUI based on PL/SQL using HTML, JAVASCRIPT and CANVAS. 
  You find version 0.95 under 'Releases' in GitHub.
 
+### Testbench (v1.0)
+![tests](https://user-images.githubusercontent.com/52179333/127061152-c799c3c2-09d5-4200-8bcc-b11f1a132dbc.png)
+
+### Testbench (rating improvement over time)
+![graph](https://user-images.githubusercontent.com/52179333/127061129-acf9c82d-e534-4284-94fe-d7acf9a172a8.png)
+
 ### References (new versions)
  - [DEMO NEW GUI v1.0 (its probably online)](https://t-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess)
  - [DEMO OLD (if you are lucky, its online)](https://u-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess)
  - [Screendump, graphics set Orange style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump1.png) ([All gfx in .png format](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/img/png6464-Std))
  - [Screendump, graphics set Gray style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump2.png) ([All gfx in .png format](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/img/png9696-Skak))
  - [The original postscript type 1 font SKAK](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/FontSKAK)
-![ssss](https://user-images.githubusercontent.com/52179333/127061152-c799c3c2-09d5-4200-8bcc-b11f1a132dbc.png)
 ### Future
 I now have made a working PL/SQL Chess Engine and a PL/SQL based web-GUI. That was my ambition, so v0.97 was expected to be the final version. The Corona disaster gave some spare time though, so v0.97 and v1.0 is here.
