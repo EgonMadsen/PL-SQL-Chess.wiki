@@ -1,8 +1,10 @@
 #  Welcome to the PL-SQL-Chess wiki.
 ***
 
-
 Here You can read about and download the (to my knowledge) first and only Chess Engine coded in the ORACLE pl/sql language. It's a full-blown Chess Engine, playing real chess with support of the major chess data formats.
+
+NOTE: the complete v1.0 source is placed under "Release 1.0"
+
 
 ### TECHNICAL (Oracle PL/SQL)
  PL/SQL is a really good and fast language when used with ORACLE SQL as it is made for.
