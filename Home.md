@@ -19,19 +19,19 @@ Here You can read about and download the (to my knowledge) first and only Chess 
  - Opening books (Polyglot format supported)
  - Static evaluation (inaccurate, but fast method, using diverse nudging techniques)
  - quiescence deepening minimax algorithm with alpha/beta cut-off and sort for better pruning
- - Q-search (deeper selective search on killer-moves like check, null-moves, hash-tables)
+ - Q-search (deeper selective search on killer-moves like check, pinnings, null-moves, hash-tables)
  - Leaf evaluation (with static deepening, inaccurate, but fast method)
  - Single CPU only
  - Supports 5 levels (from less than a second to several minutes pr move).
- - Rating: up to 1600 (on a good day...)
+ - Rating: up to 1600 (on a good day...) **NEW:** release 1.0 rating is probably up to 1900, even on a gray day.
  - PGN, FEN and EPD is supported (standard formats for positions).   
  - primitive text-based interface included for playing and executing different test-suites, like:
     bkTest, ColditzTest, ReinfeldTest and many other test-suites.
- - Full working web GUI included. including two piecesets.
+ - Full working web GUI included. including two piecesets. **NEW:** release 1.0 has sounds and a chess-clock. 
  - Fisherandom (from v0.97).
 
 ### Required:
- - Knowledge about Oracle databases (would be nice if you are Oracle DBA og developer) 
+ - Knowledge about Oracle databases (would be nice if you are Oracle DBA or developer) 
  - Access to a Oracle database (did You know, you can get one for free!)
  - Access to create pls/sql packages and tables on the database
  - The GUI needs a web-server using mod_plsql.
@@ -42,6 +42,10 @@ Here You can read about and download the (to my knowledge) first and only Chess 
 ### HISTORY
  Migrated from the Engine of PIGbase4 v2.8, I coded with M2Amiga Modula-2 v4.2 (in the mid 90ties).
    November 2019/ April 2020: improved versions 0.95/0.97, now with a GUI:
+
+July 2021: improved versions 1.0:
+  - 20% faster than v0.97
+  - rating improved (+150 ELO vs v0.97)
 
  April 2020: improved versions 0.97:
   - 30% faster than v0.95
@@ -63,7 +67,7 @@ Here You can read about and download the (to my knowledge) first and only Chess 
  You find this new version 0.95 under 'Releases' in GitHub.
 
 ### References (new versions)
- - [DEMO NEW GUI (if you are lucky, its online)](https://u-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI5.pl_chess)
+ - [DEMO NEW GUI v1.0 (its probably online)](https://t-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess)
  - [DEMO OLD (if you are lucky, its online)](https://u-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess)
  - [Screendump, graphics set Orange style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump1.png) ([All gfx in .png format](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/img/png6464-Std))
  - [Screendump, graphics set Gray style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump2.png) ([All gfx in .png format](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/img/png9696-Skak))
@@ -72,4 +76,4 @@ Here You can read about and download the (to my knowledge) first and only Chess 
 ***
 
 ### Future
-I now have made a working PL/SQL Chess Engine and a PL/SQL based web-GUI. That was my ambition, so v0.95 was expected to be the final version. The Corona disaster gave some spare time though, so v0.97 is here.
+I now have made a working PL/SQL Chess Engine and a PL/SQL based web-GUI. That was my ambition, so v0.97 was expected to be the final version. The Corona disaster gave some spare time though, so v0.97 and v1.0 is here.
