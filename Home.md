@@ -77,7 +77,6 @@ July 2021: improved versions 1.0:
  - [Screendump, graphics set Orange style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump1.png) ([All gfx in .png format](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/img/png6464-Std))
  - [Screendump, graphics set Gray style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump2.png) ([All gfx in .png format](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/img/png9696-Skak))
  - [The original postscript type 1 font SKAK](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/FontSKAK)
-[Rating by version](https://user-images.githubusercontent.com/52179333/127061129-acf9c82d-e534-4284-94fe-d7acf9a172a8.png)
-[Test bench](https://user-images.githubusercontent.com/52179333/127061152-c799c3c2-09d5-4200-8bcc-b11f1a132dbc.png)
+![ssss](https://user-images.githubusercontent.com/52179333/127061152-c799c3c2-09d5-4200-8bcc-b11f1a132dbc.png)
 ### Future
 I now have made a working PL/SQL Chess Engine and a PL/SQL based web-GUI. That was my ambition, so v0.97 was expected to be the final version. The Corona disaster gave some spare time though, so v0.97 and v1.0 is here.
