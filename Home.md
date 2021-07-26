@@ -44,8 +44,9 @@ Here You can read about and download the (to my knowledge) first and only Chess 
    November 2019/ April 2020: improved versions 0.95/0.97, now with a GUI:
 
 July 2021: improved versions 1.0:
-  - 20% faster than v0.97
-  - rating improved (+150 ELO vs v0.97)
+  - 20% faster than v0.97 due to handtuned bottelenecks and more caching. 
+  - rating improved (+150 ELO vs v0.97) as a result of a new ramp-pruning technique combined with more complex ordering techniques.
+    ESpecially on higher levels it gives a huge improvement.
 
  April 2020: improved versions 0.97:
   - 30% faster than v0.95
