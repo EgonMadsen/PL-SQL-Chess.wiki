@@ -78,7 +78,7 @@ July 2021: improved versions 1.0:
 ![graph](https://user-images.githubusercontent.com/52179333/127061129-acf9c82d-e534-4284-94fe-d7acf9a172a8.png)
 
 ### References (new versions)
- - [DEMO NEW GUI v1.0 (its probably online)](https://t-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess)
+ - [WORKING DEMO NEW GUI v1.0 (its probably online)](https://t-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess)
  - [DEMO OLD (if you are lucky, its online)](https://u-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess)
  - [Screendump, graphics set Orange style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump1.png) ([All gfx in .png format](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/img/png6464-Std))
  - [Screendump, graphics set Gray style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump2.png) ([All gfx in .png format](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/img/png9696-Skak))
