@@ -43,7 +43,7 @@ NOTE: the complete v1.0 source is placed under "Release 1.0"
   
 ### HISTORY
  Migrated from the Engine of PIGbase4 v2.8, I coded with M2Amiga Modula-2 v4.2 (in the mid 90ties).
-   November 2019/ April 2020: improved versions 0.95/0.97, now with a GUI:
+   November 2019/ April 2020 / Mar 2021 (released jul 2021): improved versions 0.95/0.97/1.0, now with a GUI:
 
 July 2021: improved versions 1.0:
   - 20% faster than v0.97 due to handtuned bottelenecks and more caching. 
