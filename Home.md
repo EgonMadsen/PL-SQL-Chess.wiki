@@ -1,4 +1,4 @@
-#  Welcome to the PL-SQL-Chess wiki.
+#  Welcome to the [PL-SQL-Chess](https://t-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess) wiki.
 ***
 
 Here You can read about and download the (to my knowledge) first and only Chess Engine coded in the ORACLE pl/sql language. It's a full-blown Chess Engine, playing real chess with support of the major chess data formats.
