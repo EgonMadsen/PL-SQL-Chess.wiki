@@ -3,7 +3,7 @@
 
 Here You can read about and download the (to my knowledge) first and only Chess Engine coded in the ORACLE pl/sql language. It's a full-blown Chess Engine, playing real chess with support of the major chess data formats.
 
-NOTE: the complete v1.0 source is placed under "Release 1.0"
+NOTE: the complete v1.0 source is placed under [Release 1.0](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v1.0)
 
 
 ### TECHNICAL (Oracle PL/SQL)
