@@ -45,13 +45,13 @@ NOTE: the complete v1.0 source is placed under [Release 1.0](https://github.com/
  Migrated from the Engine of PIGbase4 v2.8, I coded with M2Amiga Modula-2 v4.2 (in the mid 90ties).
    November 2019/ April 2020 / Mar 2021 (released jul 2021): improved versions 0.95/0.97/1.0, now with a GUI:
 
-July 2021: improved versions 1.0:
+July 2021: improved version 1.0:
   - 20% faster than v0.97 due to handtuned bottelenecks and more caching. 
   - rating improved (+150 ELO vs v0.97) as a result of a new ramp-pruning technique combined with more complex ordering techniques.
     Especially on higher levels it gives a huge improvement.
  You find this new version 1.0 under 'Releases' in GitHub.
 
- April 2020: improved versions 0.97:
+ April 2020: improved [version 0.97](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v0.97) :
   - 30% faster than v0.95
   - stronger (+70 ELO)
   - Fisherandom
@@ -59,7 +59,7 @@ July 2021: improved versions 1.0:
   - Improvements to the support of PGN, FEN and EPD formats.
  You find version 0.97 under 'Releases' in GitHub.
 
- November 2019: improved versions 0.95, now with a GUI:
+ November 2019: improved [version 0.95](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v0.95) :, now with a GUI:
  - a bit stronger
  - speed is doubled
  - support of pgn format.
