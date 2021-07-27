@@ -6,6 +6,8 @@ Here You can read about and download the (to my knowledge) first and only Chess 
 NOTE: the complete v1.0 source is placed under [Release 1.0](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v1.0)
 
 
+![Screen dump]([Release 1.0](https://github.com/EgonMadsen/PL-SQL-Chess/blob/master/img/Screendump%20mini.png))
+
 ### TECHNICAL (Oracle PL/SQL)
  PL/SQL is a really good and fast language when used with ORACLE SQL as it is made for.
  For a Chess Engine, PL/SQL is a quite restricted and slow language though, not the perfect choice.
