@@ -25,11 +25,11 @@ NOTE: the complete v1.0 source is placed under [Release 1.0](https://github.com/
  - Leaf evaluation (with static deepening, inaccurate, but fast method)
  - Single CPU only
  - Supports 5 levels (from less than a second to several minutes pr move).
- - Rating: up to 1600 (on a good day...) **NEW:** release 1.0 rating is probably up to 1900, even on a gray day.
+ - Rating: up to 1600 (on a good day...) **NEW:** [Release 1.0](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v1.0) rating is probably up to 1900, even on a gray day.
  - PGN, FEN and EPD is supported (standard formats for positions).   
  - primitive text-based interface included for playing and executing different test-suites, like:
     bkTest, ColditzTest, ReinfeldTest and many other test-suites.
- - Full working web GUI included. including two piecesets. **NEW:** release 1.0 has sounds and a chess-clock. 
+ - Full working web GUI included. including two piecesets. **NEW:** [Release 1.0](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v1.0) has sounds and a chess-clock. 
  - Fisherandom (from v0.97).
 
 ### Required:
@@ -84,4 +84,4 @@ July 2021: improved [version 1.0](https://github.com/EgonMadsen/PL-SQL-Chess/rel
  - [Screendump, graphics set Gray style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump2.png) ([All gfx in .png format](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/img/png9696-Skak))
  - [The original postscript type 1 font SKAK](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/FontSKAK)
 ### Future
-I now have made a working PL/SQL Chess Engine and a PL/SQL based web-GUI. That was my ambition, so v0.95 was expected to be the final version. The Corona disaster gave some spare time though, so v0.97 and v1.0 is here.
+I now have made a working PL/SQL Chess Engine and a PL/SQL based web-GUI. That was my ambition, so v0.95 was expected to be the final version. The Corona situation gave some spare time though, so v0.97 and v1.0 is here.
