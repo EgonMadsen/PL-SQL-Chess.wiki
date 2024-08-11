@@ -8,6 +8,9 @@ NOTE: the complete v1.01 source is placed under [Release 1.01](https://github.co
 
 ![Screen dump](https://github.com/EgonMadsen/PL-SQL-Chess/blob/master/img/Screendump%20mini.png)
 
+![image](https://github.com/user-attachments/assets/8aa105d1-68e3-4abe-9759-e897ac7b38d5)
+
+
 
 
 ### TECHNICAL (Oracle PL/SQL)
