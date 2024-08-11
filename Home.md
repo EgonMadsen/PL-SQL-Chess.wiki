@@ -82,9 +82,6 @@ July 2021: improved [version 1.0](https://github.com/EgonMadsen/PL-SQL-Chess/rel
 ### Testbench (v1.0)
 ![tests](https://user-images.githubusercontent.com/52179333/127061152-c799c3c2-09d5-4200-8bcc-b11f1a132dbc.png)
 
-### Testbench (rating improvement over time)
-![graph](https://user-images.githubusercontent.com/52179333/127061129-acf9c82d-e534-4284-94fe-d7acf9a172a8.png)
-
 ### References (new versions)
  - [WORKING DEMO NEW GUI v1.01 (its probably online)](https://t-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess)
  - [Screendump, graphics set Orange style](https://github.com/EgonMadsen/PL-SQL-Chess/releases/download/v0.95/Screendump1.png) ([All gfx in .png format](https://github.com/EgonMadsen/PL-SQL-Chess/tree/master/img/png6464-Std))
