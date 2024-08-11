@@ -41,7 +41,7 @@ NOTE: the complete v1.01 source is placed under [Release 1.01](https://github.co
  - Knowledge about Oracle databases (would be nice if you are Oracle DBA or developer) 
  - Access to a Oracle database (did You know, you can get one for free!)
  - Access to create pls/sql packages and tables on the database
- - The GUI needs a web-server using mod_plsql.
+ - The GUI needs a web-server using mod_plsql or ORDS with PL/SQL gateway and ACL.
 
 ### Recommended:
  - Packages ENGINE + ENGINE_EVAL should be compiled native as the code is optimized for that.
