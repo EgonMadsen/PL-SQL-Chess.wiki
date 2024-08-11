@@ -6,8 +6,6 @@ Here You can read about and download the (to my knowledge) first and only Chess 
 NOTE: the complete v1.01 source is placed under [Release 1.01](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v1.01)
 
 
-![Screen dump](https://github.com/EgonMadsen/PL-SQL-Chess/blob/master/img/Screendump%20mini.png)
-
 ![image](https://github.com/user-attachments/assets/8aa105d1-68e3-4abe-9759-e897ac7b38d5)
 
 
