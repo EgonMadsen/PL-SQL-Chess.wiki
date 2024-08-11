@@ -3,7 +3,7 @@
 
 Here You can read about and download the (to my knowledge) first and only Chess Engine coded in the ORACLE pl/sql language. It's a full-blown Chess Engine, playing real chess with support of the major chess data formats.
 
-NOTE: the complete v1.0 source is placed under [Release 1.0](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v1.0)
+NOTE: the complete v1.01 source is placed under [Release 1.01](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v1.01)
 
 
 ![Screen dump](https://github.com/EgonMadsen/PL-SQL-Chess/blob/master/img/Screendump%20mini.png)
@@ -12,12 +12,12 @@ NOTE: the complete v1.0 source is placed under [Release 1.0](https://github.com/
 
 ### TECHNICAL (Oracle PL/SQL)
  PL/SQL is a really good and fast language when used with ORACLE SQL as it is made for.
- For a Chess Engine, PL/SQL is a quite restricted and slow language though, not the perfect choice.
+ For a Chess Engine, PL/SQL is a quite restricted and slow language though, not the perfect choice as we need 64 bit integer and bit-operations.
  If You want top strength, don't use PL-PIG-Chess, but go for Stockfish, one of the strongest Chess Engines.
 
  Fair Performance is reached by intensive use of VARRAYS, SIMPLE_INTEGER and INLINE'able SET operators. 
  And by NOT using SQL features. By using Compile Native and Optimizer level even more speed is reachable.
- But still more than 100 times slower than more traditional compiled languages like Modula2 or C.
+ But still more than 50 times slower than more traditional compiled languages like Modula2 or C.
 
  My wishes to PL/SQL would be more datatypes: 1 bit integer (SIMPLE_BOOLEAN), 8 bit integer (SIMPLE_BYTE) , 64 bit integer datatype (SIMPLE_LONGINT) and static arrays of SIMPLE datatypes (including RAW). A real CAST.  
 
@@ -29,11 +29,11 @@ NOTE: the complete v1.0 source is placed under [Release 1.0](https://github.com/
  - Leaf evaluation (with static deepening, inaccurate, but fast method)
  - Single CPU only
  - Supports 5 levels (from less than a second to several minutes pr move).
- - Rating: up to 1600 (on a good day...) **NEW:** [Release 1.0](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v1.0) rating is probably up to 1900, even on a gray day.
+ - Rating: up to 1600 (on a good day...) **NEW:** [Release 1.01](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v1.01) rating is probably up to 2000, even on a gray day.
  - PGN, FEN and EPD is supported (standard formats for positions).   
  - primitive text-based interface included for playing and executing different test-suites, like:
     bkTest, ColditzTest, ReinfeldTest and many other test-suites.
- - Full working web GUI included. including two piecesets. **NEW:** [Release 1.0](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v1.0) has sounds and a chess-clock. 
+ - Full working web GUI included. including two piecesets. **NEW:** [Release 1.01](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v1.0) has sounds and a chess-clock. 
  - Fisherandom (from v0.97).
 
 ### Required:
@@ -47,7 +47,10 @@ NOTE: the complete v1.0 source is placed under [Release 1.0](https://github.com/
   
 ### HISTORY
  Migrated from the Engine of PIGbase4 v2.8, I coded with M2Amiga Modula-2 v4.2 (in the mid 90ties).
-   November 2019/ April 2020 / Mar 2021 (released jul 2021): improved versions 0.95/0.97/1.0, now with a GUI:
+   November 2019/ April 2020 / Mar 2021 (released jul 2021) /august 2024: improved versions 0.95/0.97/1.0/1.01, with a GUI:
+
+August 2024: improved [version 1.01](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v1.01) :
+- rating improved (+200 ELO vs v1.0)
 
 July 2021: improved [version 1.0](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v1.0) :
   - 20% faster than v0.97 due to handtuned bottelenecks and more caching. 
