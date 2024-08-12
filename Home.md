@@ -6,9 +6,6 @@ Here You can read about and download the (to my knowledge) first and only Chess 
 NOTE: the complete v1.01 source is placed under [Release 1.01](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v1.01)
 
 
-![image](https://github.com/user-attachments/assets/8aa105d1-68e3-4abe-9759-e897ac7b38d5)
-
-
 
 
 ### TECHNICAL (Oracle PL/SQL)
@@ -29,13 +26,14 @@ NOTE: the complete v1.01 source is placed under [Release 1.01](https://github.co
  - Q-search (deeper selective search on killer-moves like check, pinnings, null-moves, hash-tables)
  - Leaf evaluation (with static deepening, inaccurate, but fast method)
  - Single CPU only
- - Supports 5 levels (from less than a second to several minutes pr move).
+ - Supports 8 levels (from less than a second to several minutes pr move).
  - Rating: up to 1600 (on a good day...) **NEW:** [Release 1.01](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v1.01) rating is probably up to 2000, even on a gray day.
  - PGN, FEN and EPD is supported (standard formats for positions).   
  - primitive text-based interface included for playing and executing different test-suites, like:
-    bkTest, ColditzTest, ReinfeldTest and many other test-suites.
+    bkTest, ColditzTest, ReinfeldTest, IQ6Test, SSM45 and many other test-suites.
  - Full working web GUI included. including two piecesets. **NEW:** [Release 1.01](https://github.com/EgonMadsen/PL-SQL-Chess/releases/tag/v1.0) has sounds and a chess-clock. 
  - Fisherandom (from v0.97).
+ - Obstacle-chess (introduces the 'Obstacle' piece. A complete unknown chess-variant.
 
 ### Required:
  - Knowledge about Oracle databases (would be nice if you are Oracle DBA or developer) 
@@ -81,6 +79,10 @@ July 2021: improved [version 1.0](https://github.com/EgonMadsen/PL-SQL-Chess/rel
 
 ### Testbench (v1.0)
 ![tests](https://user-images.githubusercontent.com/52179333/127061152-c799c3c2-09d5-4200-8bcc-b11f1a132dbc.png)
+
+
+![image](https://github.com/user-attachments/assets/8aa105d1-68e3-4abe-9759-e897ac7b38d5)
+
 
 ### References (new versions)
  - [WORKING DEMO NEW GUI v1.01 (its probably online)](https://t-selfservice.ku.dk/selv/pls/PL_PIG_CHS_GUI.pl_chess)
